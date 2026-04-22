@@ -1,0 +1,41 @@
+**Key Insights**
+
+**Pricing & Discounts**
+
+* Certain product categories consistently offer **higher average discounts**, indicating aggressive promotional strategies.
+* A few products show **high MRP but relatively low discounts**, suggesting premium positioning.
+
+
+
+**Inventory & Stock Patterns**
+
+* Several **high-MRP products are out of stock**, which may indicate **strong demand or supply limitations**.
+* Inventory is **unevenly distributed across categories**, with some categories holding significantly higher stock weight.
+
+
+**Value for Money (Price per Gram)**
+
+* The **price-per-gram analysis** reveals that some smaller or premium-branded products are **significantly more expensive per unit weight**.
+* Bulk products generally provide **better value for money**, making them more cost-efficient for customers.
+
+
+
+**Category-Level Performance**
+
+* A few categories dominate in terms of **total inventory weight**, suggesting a focus on high-volume products.
+* Categories with high discounts do not always correspond to **higher inventory levels**, indicating different pricing strategies.
+
+
+
+**Data Quality Observations**
+
+* Presence of **NULL values and inconsistent pricing (e.g., 0 values)** highlights the importance of data cleaning before analysis.
+* Initial data required transformation (paise to rupees), emphasizing the need for **data standardization**.
+
+
+
+**Business Implications**
+
+* Restocking high-MRP out-of-stock products could **increase potential revenue**.
+* Optimizing pricing for high price-per-gram products may improve **customer perception of value**.
+* Categories with high inventory but low discounts could benefit from **targeted promotions** to boost sales.
